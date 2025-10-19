@@ -1,0 +1,33 @@
+<div class="container">
+  <div class="col-12">
+    <h4>You have selectged the {{TechnolgyInfor.technologyID}}</h4>
+    <table class="table table-bordered mb-4">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <!-- <th>Name</th> -->
+          <th>Duration</th>
+          <th>Location</th>
+          <th>Information</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let course of SelectedCourses">
+           <!--<td>{{course.TechnologyID}}</td> -->
+          <td>{{ course.CourseDuration }}</td>
+          <td>{{ course.CourseLocation }}</td>
+          <td>{{ course.Information }}</td>
+         
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<!--
+CustomerName : "Ravi",
+        CustomerFoodName : ["Daal","Rice"],
+        CustomerAge  : 25,
+        CustomerGender : 'Male',
+        CusotmerLocation : 'Bangolore',
+        Information   : "He is a software engineer from HSR Layout" -->
+ 

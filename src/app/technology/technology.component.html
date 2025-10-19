@@ -1,0 +1,27 @@
+<div class="container">
+    <div class="col-12">
+        <h4>Technologies Page</h4>
+        <table class="table table-bordered mb-4">
+            <thead>
+                 <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    
+                 </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let course of Technologies">
+                    <!-- <td>{{item.OrderID}}</td> -->
+
+                  <td>
+                    <!-- <a [routerLink]="['/orders-details', item.OrderID]">{{item.OrderID}}</a></td> -->
+                     <a class="btn btn-primary"
+                         (mouseover)="evtNavigation(course.TechnologyID)">
+                         {{course.TechnologyID}}</a></td>
+                    <td>{{course.TechnologyName}}</td>
+                    
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
