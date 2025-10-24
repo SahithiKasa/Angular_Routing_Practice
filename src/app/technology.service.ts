@@ -30,10 +30,10 @@ export class TechnologyService {
         },
         {
           TechnologyID:2,
-          CouseDuration:" Three months",
+          CourseDuration: "Three months",
           CourseLocation:"Banglore",
-          Information:"Prtects data ,networks from threats"
-        }
+          Information: "Prtects data ,networks from threats"
+        },
       ];
 
     }

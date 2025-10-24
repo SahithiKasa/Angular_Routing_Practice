@@ -5,6 +5,9 @@ import { AppComponent } from './app.component';
 import { MenuComponent } from './menu/menu.component';
 import { TechnologyComponent } from './technology/technology.component';
 import { TechnologyDetailsComponent } from './technology/technology-details/technology-details.component';
+import { TechnologyTestComponent } from './technology-test/technology-test.component';
+
+
 const routes: Routes = [
  {
   path:'menu',
@@ -14,15 +17,22 @@ const routes: Routes = [
  {
   path:'technology',
   component:TechnologyComponent,
- },
- {
+  children:[
+    { path:'test/:id',
+      component:TechnologyTestComponent}
+    ]
+
+    },
+    {
+      
+  
   path:'technology-details/:technologyID',
   component:TechnologyDetailsComponent
  }
 ];
  
 @NgModule({
-  declarations: [AppComponent,MenuComponent, TechnologyComponent, TechnologyDetailsComponent],
+  declarations: [AppComponent,MenuComponent, TechnologyComponent, TechnologyDetailsComponent, TechnologyTestComponent],
   imports: [BrowserModule,RouterModule.forRoot(routes)],
   providers: [],
   bootstrap: [AppComponent],

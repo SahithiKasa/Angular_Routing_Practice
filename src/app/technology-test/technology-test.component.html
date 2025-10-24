@@ -1,0 +1,13 @@
+<h3>TechnologyTest Details</h3>
+<p>You selected test ID: {{ testId }}</p>
+ 
+<div *ngIf="testId === '1'">
+  Output for Test 1
+</div>
+<div *ngIf="testId === '2'">
+  Output for Test 2
+</div>
+<div *ngIf="testId === '3'">
+  Output for Test 3
+</div>
+<router-outlet></router-outlet>
