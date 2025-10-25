@@ -4,8 +4,10 @@
         <table class="table table-bordered mb-4">
             <thead>
                 <tr>
+                    
                     <th>ID</th>
                     <th>Name</th>
+                    <th>Test</th>
 
                 </tr>
             </thead>
@@ -14,18 +16,22 @@
                     <!-- <td>{{item.OrderID}}</td> -->
 
                     <td>
-                        <!-- <a [routerLink]="['/orders-details', item.OrderID]">{{item.OrderID}}</a></td> -->
-                        <a class="btn btn-primary" (mouseover)="evtNavigation(course.TechnologyID)">
-                            {{course.TechnologyID}}</a>
+                        <a [routerLink]="['/technology-details', course.TechnologyID]" >{{course.TechnologyID}}</a>
+
+
+                        <!--<a class="btn btn-primary"
+                         (click)="evtNavigation(course.TechnologyID)">
+                         </a>-->
                     </td>
+
+                    <!--<td> {{course.TechnologyID}}</td> -->
                     <td>{{course.TechnologyName}}</td>
-
-
-                    <ul>
-                        <li><a [routerLink]="['test',1]">Test 1</a></li> <!--Test,3 is test is path and 1 is id value---->
+                     <td>{{course.TechnologyTest}}</td>
+                    <ul style="list-style-type:none;">
+                        <li><a [routerLink]="['test',1]">Test 1</a></li>
                         <li><a [routerLink]="['test',2]">Test 2</a></li>
                         <li><a [routerLink]="['test',3]">Test 3</a></li>
-                    </ul>
+                    </ul> 
 
                     <!-- Child component will load here -->
 
